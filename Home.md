@@ -1,1 +1,3 @@
-[Mysql Configuration|MYSQL-Configuration]
+ImonaCloud setup  
+
+[[Mysql Configuration|MYSQL-Configuration]]
