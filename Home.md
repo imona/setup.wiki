@@ -1,1 +1,1 @@
-Mysql Configuration
+[Mysql Configuration|MYSQL-Configuration]
