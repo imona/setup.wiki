@@ -1,0 +1,3 @@
+SET foreign_key_checks = 0;
+DELETE FROM users where id > 45;
+SET foreign_key_checks = 1;
