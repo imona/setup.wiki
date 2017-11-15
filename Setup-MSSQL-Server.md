@@ -21,3 +21,10 @@ Edit the status as the following image:
 Enable TCP/IP protocol from Sql Server Configuration Manager:  
     
 [[mssql_4.PNG]]
+
+Make sure that you have the correct server collation, Otherwise you should run the following command:
+```
+Setup /QUIET /ACTION=REBUILDDATABASE /INSTANCENAME=[InstanceName] /SQLSYSADMINACCOUNTS=[your Windows username] /SAPWD= [your password] /SQLCOLLATION="SQL_Latin1_General_CP1_CI_AS"
+```
+Check the following link for more information:  
+https://docs.microsoft.com/en-us/sql/relational-databases/collations/set-or-change-the-server-collation
