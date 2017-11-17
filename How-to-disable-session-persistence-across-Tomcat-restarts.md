@@ -1,4 +1,4 @@
-**Default Session Persistence for a Web Application **  
+**Default Session Persistence for a Web Application**  
 By default Tomcat persists all the user session (HttpSession) objects. Tomcat maintains these session objects for individual web apps under it's "work" directory. So if your web application context is "myapp", Tomcat persists the session objects in a file named "SESSIONS.ser" under directory "%Tomcat_Home%/work/Catalina/localhost/myapp". The session persistence works across Tomcat or web application restarts.
 
 **Disabling Session Persistence**  
