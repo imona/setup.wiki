@@ -21,6 +21,7 @@ Edit the status as the following image:
 Enable TCP/IP protocol from Sql Server Configuration Manager:  
     
 [[mssql_4.PNG]]
+- from the same screen go to "IP ADDRESS" tab and go to "all" section and set the TCP/IP port 1433 
 
 Make sure that you have the correct server collation, Otherwise you should run the following command:
 ```
