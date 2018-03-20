@@ -1,3 +1,5 @@
+ImonaCloud platform installation on Ubuntu 12.04 LTS, using Oracle JDK 8 & Apache Tomcat 7  
+
 ### 1. Operating System Preparation
 
 To add the default package repositories of **Ubuntu 12.04 LTS**, add the following to the **sources.list** file:
