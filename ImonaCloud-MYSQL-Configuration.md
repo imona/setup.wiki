@@ -22,3 +22,8 @@ Then restart mysql service. After restart, connect to mysql from command-line cl
 Execute these two commands one by one:  
 `GRANT ALL PRIVILEGES ON *.* TO 'root'@'%' IDENTIFIED BY 'password_of_root_user' WITH GRANT OPTION;`  
 `FLUSH PRIVILEGES;`  
+
+
+create db named imona3  
+character set: utf8  
+collation: utf8_general_ci  
