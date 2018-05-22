@@ -25,6 +25,8 @@ Execute these two commands one by one:
 
 
 ## Create Default DB
+```
 name: imona3  
 character set: utf8  
 collation: utf8_general_ci  
+```
