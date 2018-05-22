@@ -24,6 +24,7 @@ Execute these two commands one by one:
 `FLUSH PRIVILEGES;`  
 
 
-create db named imona3  
+## Create Default DB
+name: imona3  
 character set: utf8  
 collation: utf8_general_ci  
